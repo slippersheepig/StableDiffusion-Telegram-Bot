@@ -1,4 +1,4 @@
 Pillow==12.3.0
-pyTelegramBotAPI==4.37.0
+pyTelegramBotAPI==4.37.1
 python-decouple==3.8
 requests==2.34.2
